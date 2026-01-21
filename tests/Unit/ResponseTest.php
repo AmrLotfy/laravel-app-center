@@ -11,8 +11,9 @@ class ResponseTest extends TestCase
     {
         $response = Response::success(['key' => 'value'], 200);
 
-        $this->assertTrue($response->success());
+        $this->assertTrue($response->successful());
         $this->assertTrue($response->ok());
+        $this->assertTrue($response->isSuccess());
         $this->assertFalse($response->failed());
         $this->assertEquals(['key' => 'value'], $response->data());
         $this->assertEquals('value', $response->data('key'));
@@ -24,8 +25,9 @@ class ResponseTest extends TestCase
     {
         $response = Response::failure('Something went wrong', ['error_code' => 500], 500);
 
-        $this->assertFalse($response->success());
+        $this->assertFalse($response->successful());
         $this->assertFalse($response->ok());
+        $this->assertFalse($response->isSuccess());
         $this->assertTrue($response->failed());
         $this->assertEquals('Something went wrong', $response->error());
         $this->assertEquals(500, $response->statusCode());

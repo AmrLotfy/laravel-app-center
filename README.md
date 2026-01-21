@@ -410,9 +410,10 @@ All methods return a `Response` object with consistent methods:
 $response = AppCenter::slack()->message('#general', 'Hello!');
 
 // Check status
-$response->success();    // bool
+$response->successful(); // bool
+$response->ok();         // alias for successful()
+$response->isSuccess();  // alias for successful()
 $response->failed();     // bool
-$response->ok();         // alias for success()
 
 // Get data
 $response->data();              // array - all data

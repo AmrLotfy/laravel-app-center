@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -r:*)",
+      "Bash(php -l:*)",
+      "Bash(composer validate:*)",
+      "Bash(composer install:*)",
+      "Bash(vendor/bin/phpunit:*)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(composer update:*)"
+    ]
+  }
+}

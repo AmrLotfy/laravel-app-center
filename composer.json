@@ -1,13 +1,12 @@
 {
     "name": "amrlotfy/laravel-app-center",
-    "version": "1.0.0",
     "description": "A unified Laravel package for integrating with popular third-party services like Slack, WhatsApp, Telegram, ElevenLabs, and OpenAI",
     "keywords": ["laravel", "slack", "whatsapp", "telegram", "elevenlabs", "openai", "api", "integration"],
     "license": "MIT",
     "authors": [
         {
             "name": "Amr Lotfy",
-            "email": "amr@example.com"
+            "email": "amrlotfy07@gmail.com"
         }
     ],
     "require": {
