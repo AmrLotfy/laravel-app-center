@@ -9,7 +9,7 @@ use AmrLotfy\AppCenter\Support\Response;
 class WhatsAppChannel extends BaseChannel implements MessagingChannelInterface
 {
     protected array $requiredConfig = ['access_token', 'phone_number_id'];
-    protected string $apiVersion = 'v18.0';
+    protected string $apiVersion = 'v23.0';
 
     /**
      * Get the channel name.
@@ -24,7 +24,7 @@ class WhatsAppChannel extends BaseChannel implements MessagingChannelInterface
      */
     protected function boot(): void
     {
-        $this->apiVersion = $this->config['api_version'] ?? 'v18.0';
+        $this->apiVersion = $this->config['api_version'] ?? 'v23.0';
 
         $baseUrl = "https://graph.facebook.com/{$this->apiVersion}";
         $this->http->setBaseUrl($baseUrl);
